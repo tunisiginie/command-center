@@ -30,7 +30,8 @@ export function Tile({ tile, className, interactive = true, jiggle = false }: Ti
   const icon = (
     <div
       className={cn(
-        "glass tile-touch relative aspect-square w-full overflow-hidden rounded-2xl",
+        "tile-touch relative aspect-square w-full overflow-hidden",
+        tile.bare ? "" : "glass rounded-2xl",
         jiggle && "tile-jiggle",
       )}
       style={!tile.imageUrl ? { backgroundColor: tile.accent } : undefined}

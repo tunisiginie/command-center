@@ -10,5 +10,7 @@ export interface Tile {
   imageUrl: string | null;
   /** Fallback background color (hex) used when there's no image. */
   accent: string;
+  /** Draw the image with no card/frame behind it (for transparent, shaped artwork). */
+  bare?: boolean;
   position: number;
 }
