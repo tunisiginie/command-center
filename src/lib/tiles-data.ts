@@ -29,7 +29,7 @@ export const TILES: Tile[] = [
     id: "rent-a-pro",
     label: "Rent a Pro",
     tagline: "Instant expert advice",
-    url: "https://rent-a-pro-zeta.vercel.app",
+    url: "https://rentapro.dev",
     imageUrl: "/tiles/rent-a-pro.png",
     bare: true,
     accent: "#00c805",
