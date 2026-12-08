@@ -108,4 +108,14 @@ export const TILES: Tile[] = [
     accent: "#0a66c2",
     position: 9,
   },
+  {
+    id: "imovie2",
+    label: "imovie2.0",
+    tagline: "Movies with an AI editor",
+    url: "https://claude.ai/artifact/M3xfayqpNm5QoxH4jxmEEW",
+    imageUrl: "/tiles/imovie2.png",
+    bare: true,
+    accent: "#0ea5e9",
+    position: 10,
+  },
 ];
