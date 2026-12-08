@@ -65,8 +65,8 @@ export const TILES: Tile[] = [
   {
     id: "ai-professor",
     label: "AI Professor",
-    tagline: "ML program",
-    url: "https://claude.ai/artifact/HojbwqomyVVxHNn6BwHQ3t",
+    tagline: "Teach me anything",
+    url: "https://claude.ai/artifact/PoULSTk2yBU2DGjAygD3zP",
     imageUrl: "/tiles/ai-professor.png",
     bare: true,
     accent: "#1cc9b0",
@@ -117,14 +117,5 @@ export const TILES: Tile[] = [
     bare: true,
     accent: "#0ea5e9",
     position: 10,
-  },
-  {
-    id: "lectern",
-    label: "Lectern",
-    tagline: "Audiobooks that teach me",
-    url: "https://claude.ai/artifact/PoULSTk2yBU2DGjAygD3zP",
-    imageUrl: null,
-    accent: "#5e1626",
-    position: 11,
   },
 ];
