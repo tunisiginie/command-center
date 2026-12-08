@@ -118,4 +118,13 @@ export const TILES: Tile[] = [
     accent: "#0ea5e9",
     position: 10,
   },
+  {
+    id: "lectern",
+    label: "Lectern",
+    tagline: "Audiobooks that teach me",
+    url: "https://claude.ai/artifact/PoULSTk2yBU2DGjAygD3zP",
+    imageUrl: null,
+    accent: "#5e1626",
+    position: 11,
+  },
 ];
