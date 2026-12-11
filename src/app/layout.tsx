@@ -19,7 +19,8 @@ export const metadata: Metadata = {
   description: "Every app, prototype, and profile you've built, one tap away.",
   // Standalone home-screen app. No `title` here on purpose — that would set
   // apple-mobile-web-app-title and override the dynamic <title>.
-  appleWebApp: { capable: true, statusBarStyle: "default" },
+  // black-translucent lets the baby-blue app backdrop run up under the status bar.
+  appleWebApp: { capable: true, statusBarStyle: "black-translucent" },
 };
 
 export const viewport: Viewport = {

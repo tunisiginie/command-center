@@ -180,3 +180,11 @@
     }
   }
 }
+
+/* Installed (home-screen) app: baby-blue backdrop instead of white, light theme only. */
+@media (display-mode: standalone) {
+  html:not(.dark),
+  html:not(.dark) body {
+    background-color: #a9d8f5;
+  }
+}
